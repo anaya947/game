@@ -1,0 +1,5 @@
+1945|1939|1918|1950
+George Washington|Thomas Jefferson|Abraham Lincoln|John Adams
+Romans|Greeks|Egyptians|Mayans
+1776|1789|1492|1812
+Christopher Columbus|Vasco da Gama|Marco Polo|Leif Erikson

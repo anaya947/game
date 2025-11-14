@@ -1,0 +1,5 @@
+Central Processing Unit|Computer Processing Unit|Central Processor Unit|Computer Processor Unit
+Python|Java|JavaScript|C++
+C++17|C++20|C++23|C++14
+Queue|Stack|Array|Linked List
+Hyper Text Markup Language|High Tech Modern Language|Hyper Transfer Markup Language|Home Tool Markup Language

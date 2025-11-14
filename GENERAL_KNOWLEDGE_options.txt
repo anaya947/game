@@ -1,0 +1,5 @@
+Mars|Venus|Jupiter|Saturn
+5|6|7|8
+Atlantic|Indian|Arctic|Pacific
+Elephant|Lion|Tiger|Gorilla
+Seoul|Beijing|Tokyo|Bangkok
